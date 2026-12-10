@@ -1,0 +1,6 @@
+{
+  "name": "FindIt",
+  "description": "AI-powered Lost & Found platform for campuses, public spaces, and large events with privacy shielding, two-way verification, anonymous chat, and verified handover.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
